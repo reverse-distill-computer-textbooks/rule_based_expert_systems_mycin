@@ -1,0 +1,202 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "Start here",
+    "part": "Guide"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "1. Origins of the rule-based project",
+    "part": "Background"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "2. Production systems before the project",
+    "part": "Background"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "3. Evolution of the rule notation",
+    "part": "Using rules"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "4. Architecture of the rule engine",
+    "part": "Using rules"
+  },
+  {
+    "file": "docs/05.md",
+    "title": "5. Internals of consultation",
+    "part": "Using rules"
+  },
+  {
+    "file": "docs/06.md",
+    "title": "6. Generating and comparing alternatives",
+    "part": "Using rules"
+  },
+  {
+    "file": "docs/07.md",
+    "title": "7. Acquiring expert knowledge",
+    "part": "Building knowledge bases"
+  },
+  {
+    "file": "docs/08.md",
+    "title": "8. Auditing completeness and consistency",
+    "part": "Building knowledge bases"
+  },
+  {
+    "file": "docs/09.md",
+    "title": "9. Interactive transfer of expertise",
+    "part": "Building knowledge bases"
+  },
+  {
+    "file": "docs/10.md",
+    "title": "10. Uncertainty and evidential support",
+    "part": "Reasoning under uncertainty"
+  },
+  {
+    "file": "docs/11.md",
+    "title": "11. A historical model of inexact inference",
+    "part": "Reasoning under uncertainty"
+  },
+  {
+    "file": "docs/12.md",
+    "title": "12. Probability and certainty factors",
+    "part": "Reasoning under uncertainty"
+  },
+  {
+    "file": "docs/13.md",
+    "title": "13. Reasoning with evidence sets",
+    "part": "Reasoning under uncertainty"
+  },
+  {
+    "file": "docs/14.md",
+    "title": "14. Reusing the inference engine",
+    "part": "Generalizing the architecture"
+  },
+  {
+    "file": "docs/15.md",
+    "title": "15. Reusable rule-based consultation",
+    "part": "Generalizing the architecture"
+  },
+  {
+    "file": "docs/16.md",
+    "title": "16. Experience with a reusable shell",
+    "part": "Generalizing the architecture"
+  },
+  {
+    "file": "docs/17.md",
+    "title": "17. Explanation as a research problem",
+    "part": "Explaining reasoning"
+  },
+  {
+    "file": "docs/18.md",
+    "title": "18. Designing explanation facilities",
+    "part": "Explaining reasoning"
+  },
+  {
+    "file": "docs/19.md",
+    "title": "19. Explaining specialized recommendations",
+    "part": "Explaining reasoning"
+  },
+  {
+    "file": "docs/20.md",
+    "title": "20. Explanations grounded in causal knowledge",
+    "part": "Explaining reasoning"
+  },
+  {
+    "file": "docs/21.md",
+    "title": "21. Choosing alternative representations",
+    "part": "Other representations"
+  },
+  {
+    "file": "docs/22.md",
+    "title": "22. Monitoring a changing system",
+    "part": "Other representations"
+  },
+  {
+    "file": "docs/23.md",
+    "title": "23. Combining frames and rules",
+    "part": "Other representations"
+  },
+  {
+    "file": "docs/24.md",
+    "title": "24. A second look at frame systems",
+    "part": "Other representations"
+  },
+  {
+    "file": "docs/25.md",
+    "title": "25. Building a case tutor",
+    "part": "Tutoring"
+  },
+  {
+    "file": "docs/26.md",
+    "title": "26. Tutoring with a rule base",
+    "part": "Tutoring"
+  },
+  {
+    "file": "docs/27.md",
+    "title": "27. Knowledge beyond production rules",
+    "part": "Extending rules"
+  },
+  {
+    "file": "docs/28.md",
+    "title": "28. Reasoning about rules themselves",
+    "part": "Extending rules"
+  },
+  {
+    "file": "docs/29.md",
+    "title": "29. Rules for explanations and tutoring",
+    "part": "Extending rules"
+  },
+  {
+    "file": "docs/30.md",
+    "title": "30. Evaluating an expert system",
+    "part": "Evaluating performance"
+  },
+  {
+    "file": "docs/31.md",
+    "title": "31. Comparing expert-system outputs",
+    "part": "Evaluating performance"
+  },
+  {
+    "file": "docs/32.md",
+    "title": "32. Designing an expert-system interface",
+    "part": "Designing for human use"
+  },
+  {
+    "file": "docs/33.md",
+    "title": "33. Interpreting structured English",
+    "part": "Designing for human use"
+  },
+  {
+    "file": "docs/34.md",
+    "title": "34. Studying attitudes toward automation",
+    "part": "Designing for human use"
+  },
+  {
+    "file": "docs/35.md",
+    "title": "35. An expert system for managing a structured plan",
+    "part": "Designing for human use"
+  },
+  {
+    "file": "docs/36.md",
+    "title": "36. Lessons from the research program",
+    "part": "Conclusions"
+  },
+  {
+    "file": "docs/epilog.md",
+    "title": "Epilog. What to take from the experiment",
+    "part": "Back matter"
+  },
+  {
+    "file": "docs/appendix-a.md",
+    "title": "Appendix. A new annotated dialogue",
+    "part": "Back matter"
+  },
+  {
+    "file": "docs/review.md",
+    "title": "Cross-chapter review",
+    "part": "Guide"
+  }
+]
